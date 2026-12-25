@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore OfficeFlow 360, a public read-only showcase of ONE ELEVEN's office management platform by Oday Al-Wahedy.">
+<meta property="og:title" content="OfficeFlow 360 | ONE ELEVEN"><meta property="og:description" content="Explore four operational modules in a safe, interactive showcase with illustrative data.">
+<title>OfficeFlow 360 | ONE ELEVEN</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="shell">
+<aside class="side"><div class="brand"><strong>OfficeFlow 360</strong><small>111 | PRIVATE EDITION</small></div>
+<nav aria-label="Operational modules" id="nav">
+<button data-page="overview" aria-current="page">Overview</button>
+<button data-page="facilities">Facilities</button><button data-page="warehouse">Warehouse</button><button data-page="transport">Transport</button><button data-page="access">Access Cards</button>
+</nav><div class="side-bottom"><p class="motto">PEOPLE · PROCESSES<br>TECHNOLOGY</p>
+<div class="contact"><strong class="brand111">111 | ONE ELEVEN</strong><small>PRIVATE EDITION</small><strong class="name">Oday Al-Wahedy</strong><hr><a href="tel:+962771111990">+962 77 111 1990</a><a href="mailto:oday.alwahedy@hotmail.com">oday.alwahedy<br>@hotmail.com</a><a class="linkedin" href="https://www.linkedin.com/in/odayalwahedy" target="_blank" rel="noopener noreferrer">LinkedIn<br><small>odayalwahedy</small></a></div></div>
+</aside>
+<main id="main">
+<section id="overview" class="overview">
+<header class="hero"><span class="eyebrow"><span class="dot"></span> PUBLIC SHOWCASE · READ ONLY</span><h1>Office Management Platform</h1><p>111 | PRIVATE EDITION | ODAY AL-WAHEDY</p></header>
+<div class="overview-bottom"><div class="modules-head">OPERATIONAL MODULES</div>
+<div class="cards">
+<button class="module" data-page="facilities"><strong>Facilities Management</strong><span>Assets &amp; maintenance</span></button>
+<button class="module" data-page="warehouse"><strong>Warehouse Management</strong><span>Stock &amp; inventory</span></button>
+<button class="module" data-page="transport"><strong>Transport Management</strong><span>Fleet &amp; trips</span></button>
+<button class="module" data-page="access"><strong>Access Card Management</strong><span>Visitors &amp; cards</span></button>
+</div>
+<div class="status"><div><h2>OfficeFlow status</h2><p>Explore the platform with illustrative records. No live data is connected.</p></div><button data-page="facilities" class="gold">Explore modules</button><span class="lock">READ ONLY</span></div>
+<footer>PEOPLE | PROCESSES | TECHNOLOGY <span>·</span> POWER APPS CONCEPT SHOWCASE</footer>
+</div></section>
+<section id="workspace" class="workspace" hidden aria-live="polite">
+<header class="workspace-header"><div><span class="eyebrow"><span class="dot"></span> 111 | PUBLIC SHOWCASE</span><h1 id="module-title"></h1><p id="module-desc"></p></div><button data-page="overview" class="outline">Overview</button></header>
+<div class="notice"><strong>View-only demonstration</strong><span>All records are fictional examples. Browse, search and inspect details; creating, editing, deleting and app settings are not available.</span></div>
+<div class="stats" id="stats"></div><div class="workspace-panel">
+<div class="panel-head"><div><h2 id="table-title">Operational register</h2><p id="result-count"></p></div><label class="search">Search records <input id="search" type="search" placeholder="Search by code, name or status" autocomplete="off"></label></div>
+<div class="tabs" id="tabs" aria-label="Record categories"></div>
+<div class="table-wrap"><table><thead><tr><th>Reference</th><th>Description</th><th>Category</th><th>Status</th><th>Details</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div><div id="detail" class="detail" hidden><div class="detail-head"><div><span class="eyebrow">READ-ONLY RECORD</span><h2 id="record-title"></h2></div><button id="close-detail" class="outline">Close</button></div><dl id="details"></dl><p class="detail-note">This is a sample detail view, not an editable form.</p></div>
+<footer>ONE ELEVEN · ODAY AL-WAHEDY | SAMPLE DATA ONLY</footer>
+</section>
+</main></div><script src="app.js"></script></body></html>
